@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AutoDrive — підбір та продаж перевірених автомобілів з гарантією у Харкові. Trade-In, кредит та запис на тест-драйв.">
+  <title>AutoDrive — Перевірені автомобілі з гарантією у Харкові</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#hero" class="logo" aria-label="AutoDrive — на головну">
+        Auto<span class="logo__accent">Drive</span>
+      </a>
+      <nav class="nav" id="mainNav" aria-label="Головна навігація">
+        <ul class="nav__list">
+          <li><a href="#catalog" class="nav__link">Каталог авто</a></li>
+          <li><a href="#benefits" class="nav__link">Умови купівлі</a></li>
+          <li><a href="#benefits" class="nav__link">Переваги</a></li>
+          <li><a href="#booking" class="nav__link">Тест-драйв</a></li>
+        </ul>
+        <a href="tel:+380675401824" class="nav__phone-mobile">+38 (067) 540-18-24</a>
+      </nav>
+      <a href="tel:+380675401824" class="header__phone">+38 (067) 540-18-24</a>
+      <button type="button" class="burger" id="burgerBtn" aria-label="Відкрити меню" aria-expanded="false" aria-controls="mainNav">
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+      </button>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <h1 class="hero__title">Перевірені автомобілі з гарантією та прозорою історією</h1>
+          <p class="hero__subtitle">
+            Підбір нових та вживаних авто у Харкові. Повна технічна перевірка перед продажем, обмін за програмою Trade-In та швидкий запис на тест-драйв.
+          </p>
+          <a href="#catalog" class="btn btn--primary hero__btn">Переглянути каталог</a>
+          <div class="hero__stats">
+            <div class="stat">
+              <span class="stat__value">120+</span>
+              <span class="stat__label">авто на майданчику</span>
+            </div>
+            <div class="stat">
+              <span class="stat__value">12 міс.</span>
+              <span class="stat__label">гарантії на авто</span>
+            </div>
+            <div class="stat">
+              <span class="stat__value">Trade-In</span>
+              <span class="stat__label">обмін за 1 день</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero__media">
+          <img src="img/mazda-cx5.jpg" alt="Автомобіль у виставковому залі AutoDrive у Харкові" class="hero__img">
+        </div>
+      </div>
+    </section>
+    <section class="catalog" id="catalog">
+      <div class="container">
+        <div class="catalog__top">
+          <h2 class="section-title">Автомобілі в наявності</h2>
+          <p class="rate-badge" id="rateBadge">Курс НБУ: завантаження...</p>
+        </div>
+        <div class="catalog__controls">
+          <div class="filters" role="group" aria-label="Фільтр за типом кузова">
+            <button type="button" class="filter-btn is-active" data-filter="all">Усі</button>
+            <button type="button" class="filter-btn" data-filter="sedan">Седан</button>
+            <button type="button" class="filter-btn" data-filter="crossover">Кросовер</button>
+            <button type="button" class="filter-btn" data-filter="hatchback">Хетчбек</button>
+            <button type="button" class="filter-btn" data-filter="electric">Електромобіль</button>
+          </div>
+          <div class="currency-switch" role="group" aria-label="Перемикач валюти">
+            <button type="button" class="currency-btn is-active" data-currency="USD">USD $</button>
+            <button type="button" class="currency-btn" data-currency="UAH">UAH ₴</button>
+          </div>
+        </div>
+        <div class="cars-grid" id="carsGrid"></div>
+      </div>
+    </section>
+    <section class="benefits" id="benefits">
+      <div class="container">
+        <h2 class="section-title">Умови купівлі та переваги</h2>
+        <div class="benefits-grid">
+          <article class="benefit-card">
+            <div class="benefit-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M9 12l2 2 4-4"></path>
+                <circle cx="12" cy="12" r="9"></circle>
+              </svg>
+            </div>
+            <h3 class="benefit-card__title">Перевірка 110 пунктів</h3>
+            <p class="benefit-card__text">Повна діагностика кузова, двигуна, ходової частини та комп'ютерних систем перед виставленням на продаж.</p>
+          </article>
+          <article class="benefit-card">
+            <div class="benefit-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 3l7 4v5c0 5-3.5 8.5-7 9-3.5-.5-7-4-7-9V7l7-4z"></path>
+              </svg>
+            </div>
+            <h3 class="benefit-card__title">Гарантія 12 місяців</h3>
+            <p class="benefit-card__text">Офіційна технічна гарантія на основні вузли й агрегати автомобіля з обслуговуванням на сертифікованому СТО.</p>
+          </article>
+          <article class="benefit-card">
+            <div class="benefit-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M7 10l5-5 5 5"></path>
+                <path d="M17 14l-5 5-5-5"></path>
+              </svg>
+            </div>
+            <h3 class="benefit-card__title">Обмін за Trade-In</h3>
+            <p class="benefit-card__text">Безкоштовна оцінка вашого поточного авто за 40 хвилин та зарахування його вартості у перший внесок.</p>
+          </article>
+          <article class="benefit-card">
+            <div class="benefit-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+            </div>
+            <h3 class="benefit-card__title">Кредит та лізинг</h3>
+            <p class="benefit-card__text">Перший внесок від 20%, прозорі умови без прихованих комісій та попереднє рішення банку за 1 годину.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="booking" id="booking">
+      <div class="container">
+        <h2 class="section-title">Запис на огляд або тест-драйв</h2>
+        <form class="booking-form" id="bookingForm" novalidate>
+          <div class="booking-form__row">
+            <div class="form-group">
+              <label for="clientName" class="form-label">Ваше ім'я</label>
+              <input type="text" id="clientName" name="clientName" class="form-input" placeholder="Руслан" required>
+              <span class="form-error" id="nameError"></span>
+            </div>
+            <div class="form-group">
+              <label for="clientPhone" class="form-label">Номер телефону</label>
+              <input type="tel" id="clientPhone" name="clientPhone" class="form-input" placeholder="+38 (067) 000-00-00" required>
+              <span class="form-error" id="phoneError"></span>
+            </div>
+            <div class="form-group">
+              <label for="carSelect" class="form-label">Обраний автомобіль</label>
+              <select id="carSelect" name="carSelect" class="form-input">
+                <option value="BMW X5 xDrive30d 2021">BMW X5 xDrive30d 2021</option>
+                <option value="Mazda CX-5 2022">Mazda CX-5 2022</option>
+                <option value="Skoda Octavia A8 2021">Skoda Octavia A8 2021</option>
+                <option value="Toyota Camry 2022">Toyota Camry 2022</option>
+                <option value="Volkswagen ID.4 2023">Volkswagen ID.4 2023</option>
+                <option value="Audi A6 45 TFSI 2020">Audi A6 45 TFSI 2020</option>
+              </select>
+              <span class="form-error" id="carError"></span>
+            </div>
+          </div>
+          <div class="booking-form__footer">
+            <button type="submit" class="btn btn--primary">Надіслати заявку</button>
+            <p class="form-success" id="formSuccess" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__info">
+        <a href="#hero" class="logo logo--light">
+          Auto<span class="logo__accent">Drive</span>
+        </a>
+        <p class="footer__address">м. Харків, пр-т Науки, 42 • Щодня з 09:00 до 20:00</p>
+      </div>
+      <div class="footer__contacts">
+        <a href="tel:+380675401824" class="footer__phone">+38 (067) 540-18-24</a>
+        <p class="footer__copy">© 2026 AutoDrive. Усі права захищено.</p>
+      </div>
+    </div>
+  </footer>
+  <div class="modal" id="carModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal__backdrop" id="modalBackdrop"></div>
+    <div class="modal__dialog">
+      <button type="button" class="modal__close" id="modalCloseBtn" aria-label="Закрити вікно">×</button>
+      <div class="modal__body" id="modalBody"></div>
+    </div>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>
